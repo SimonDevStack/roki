@@ -1,3 +1,6 @@
+mod ui;
+use crate::ui::foo::main_ui;
+
 fn main() {
-    println!("Hello, world!");
+    let _ = main_ui();
 }
